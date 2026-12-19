@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'AddToAny',
         'Add AddToAny sharing tool to your posts and pages',
         'Franck Paul',
-        '6.1',
+        '6.2',
         [
-            'date'        => '2026-11-07T16:39:54+0100',
+            'date'        => '2026-12-19T10:43:19+0100',
             'requires'    => [['core', '2.39']],
             'permissions' => 'My',
             'type'        => 'plugin',
