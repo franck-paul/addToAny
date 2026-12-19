@@ -128,7 +128,10 @@ class Manage
         $ata_prefix         = $settings->getStr('prefix', false);
         $ata_suffix         = $settings->getStr('suffix', false);
 
-        App::backend()->page()->openModule(My::name());
+        App::backend()->page()->openModule(
+            My::name(),
+            App::backend()->page()->jsConfirmClose('addtoany_params')
+        );
 
         echo App::backend()->page()->breadcrumb(
             [
